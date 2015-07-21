@@ -1,2 +1,2 @@
-Install via https://github.com/supermarin/Alcatraz
+Install via [Alcatraz] (https://github.com/supermarin/Alcatraz)
 
